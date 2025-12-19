@@ -1,0 +1,51 @@
+name: vysilacka
+version: '1.0'
+main: org.vysilacka.Vysilacka
+api-version: '1.19'
+depend:
+  - LuckPerms
+commands:
+  vpo:
+    description: Odeslat zprávu do policejní vysílačky.
+    usage: /vpo <zpráva>
+    permission: vysilacka.vpo
+  vvl:
+    description: Odeslat zprávu do vládní vysílačky.
+    usage: /vvl <zpráva>
+    permission: vysilacka.vvl
+  vzd:
+    description: Odeslat zprávu do vysílačky mediků.
+    usage: /vzd <zpráva>
+    permission: vysilacka.vzd
+  vnku:
+    description: Odeslat zprávu do vysílačky nku.
+    usage: /vnku <zpráva>
+    permission: vysilacka.vnku
+  vall:
+    description: Odeslat zprávu do vysílačky všem.
+    usage: /vall <zpráva>
+    permission: vysilacka.vall
+  vpr:
+    description: vysilačka pro oznámení od prezidenta
+    usage: /vpr <zpráva>
+    permission: vysilacka.vpr
+  vyon:
+    description: zapne vysilačku
+    usage: /von
+    permission: vysilacka.vyon
+  vyoff:
+    description: vypne vysilačku
+    usage: /vof
+    permission: vysilacka.vyoff
+  var:
+    description: vysilacka pro armádu
+    usage: /vof
+    permission: vysilacka.var
+  vm:
+    description: vysilacka pro mafii
+    usage: /vof
+    permission: vysilacka.vm
+  vha:
+    description: vysilacka pro hasiče
+    usage: /vof
+    permission: vysilacka.vha

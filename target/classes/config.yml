@@ -1,0 +1,41 @@
+commands:
+  vpo:
+    prefix: "§b[Policie-Vysílačka]"
+    permission: "vysilacka.vpo"
+  vha:
+    prefix: "§c[Hasič-Vysílačka]"
+    permission: "vysilacka.vha"
+  var:
+    prefix: "§2[Army-Vysílačka]"
+    permission: "vysilacka.var"
+  vvl:
+    prefix: "§d[Vláda-Vysílačka]"
+    permission: "vysilacka.vvl"
+  vzd:
+    prefix: "§a[Zdravotník-Vysílačka]"
+    permission: "vysilacka.vzd"
+  vnku:
+    prefix: "§8[NKÚ-Vysílačka]"
+    permission: "vysilacka.vnku"
+  vall:
+    prefix: "§3[ALL-Vysílačka]"
+    permission: "vysilacka.vall"
+  vpr:
+    prefix: "§c[Rozhlas-Vysílačka]"
+    permission: "vysilacka.vpr"
+  vyon:
+    prefix: "[Vysílačka]"
+    permission: "vysilacka.vyon"
+  vyoff:
+    prefix: "[Vysílačka]"
+    permission: "vysilacka.vyoff"
+  vm:
+    prefix: "[Mafie-Vysílačka]"
+    permission: "vysilacka.vm"
+history:
+  retention_minutes: 2880 # Doba uchování historie zpráv v minutách
+
+
+
+
+
